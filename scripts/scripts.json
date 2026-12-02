@@ -56,6 +56,13 @@
       "description": "For a STEP file you can use this remote worker script to upload the step file to the server and it will convert it in a freecad part.",
       "jobType": "CAD_REMOTE_JOB",
       "downloadUrl": "https://raw.githubusercontent.com/redshift2/Part-Manager_Remote_worker/main/scripts/import_step_assembly_options.py"
+    },
+    {
+      "name": "import_f3d.py",
+      "version": "0.2.25",
+      "description": "Self-contained native Fusion F3D solid import (experimental)",
+      "jobType": "CAD_REMOTE_JOB",
+      "downloadUrl": "https://raw.githubusercontent.com/redshift2/Part-Manager_Remote_worker/main/scripts/import_f3d.py"
     }
   ]
 }
